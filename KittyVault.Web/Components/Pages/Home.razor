@@ -1,0 +1,29 @@
+﻿@page "/"
+@using Microsoft.AspNetCore.Components.Authorization
+
+<PageTitle>KittyVault</PageTitle>
+
+<AuthorizeView>
+    <Authorized>
+        <h1>Welcome, @context.User.Identity?.Name! 🐱</h1>
+        <p>You're successfully authenticated with GitHub.</p>
+        
+        <div class="info-card">
+            <h3>Your Claims</h3>
+            <ul>
+                @foreach (var claim in context.User.Claims)
+                {
+                    <li>
+                        <strong>@claim.Type:</strong> @claim.Value
+                    </li>
+                }
+            </ul>
+        </div>
+    </Authorized>
+    
+    <NotAuthorized>
+        <h1>Welcome to KittyVault 🐱</h1>
+        <p>Your personal dashboard for GitHub and Discord.</p>
+        <p>Click "Login with GitHub" to get started!</p>
+    </NotAuthorized>
+</AuthorizeView>

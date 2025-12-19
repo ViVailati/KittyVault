@@ -1,0 +1,12 @@
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/bin/Debug/net10.0/KittyVault.ServiceDefaults.deps.json
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/bin/Debug/net10.0/KittyVault.ServiceDefaults.dll
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/bin/Debug/net10.0/KittyVault.ServiceDefaults.pdb
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/KittyVault.ServiceDefaults.csproj.AssemblyReference.cache
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/KittyVault.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/KittyVault.ServiceDefaults.AssemblyInfoInputs.cache
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/KittyVault.ServiceDefaults.AssemblyInfo.cs
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/KittyVault.ServiceDefaults.csproj.CoreCompileInputs.cache
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/KittyVault.ServiceDefaults.dll
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/refint/KittyVault.ServiceDefaults.dll
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/KittyVault.ServiceDefaults.pdb
+/Users/israel.gomez/personal/KittyVault/KittyVault.ServiceDefaults/obj/Debug/net10.0/ref/KittyVault.ServiceDefaults.dll
